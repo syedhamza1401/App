@@ -1,0 +1,119 @@
+[
+  {
+    "test": "User Registration",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:41.454867",
+    "response": {
+      "status_code": 200,
+      "has_token": true,
+      "user_id": "69a1ec6d3e4fdc4a5f4689fc"
+    }
+  },
+  {
+    "test": "User Login",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:41.790374",
+    "response": {
+      "status_code": 200,
+      "has_token": true
+    }
+  },
+  {
+    "test": "Dashboard Stats",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:41.940364",
+    "response": {
+      "status_code": 200,
+      "stats": {
+        "total_orders": 0,
+        "active_orders": 0,
+        "completed_orders": 0,
+        "urgent_orders_count": 0,
+        "urgent_order_ids": []
+      }
+    }
+  },
+  {
+    "test": "Create Vendor",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:42.060041",
+    "response": {
+      "status_code": 200,
+      "vendor_id": "69a1ec6e3e4fdc4a5f4689fd",
+      "name": "Print Vendor",
+      "specialty": [
+        "Wedding Cards",
+        "Bill Books"
+      ]
+    }
+  },
+  {
+    "test": "Get Vendors",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:42.235103",
+    "response": {
+      "status_code": 200,
+      "vendor_count": 1,
+      "created_vendor_found": true
+    }
+  },
+  {
+    "test": "Create Order",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:42.375575",
+    "response": {
+      "status_code": 200,
+      "order_id": "69a1ec6e3e4fdc4a5f4689fe",
+      "product_type": "wedding_cards",
+      "total_steps": 4,
+      "customer_name": "John Doe"
+    }
+  },
+  {
+    "test": "Get Orders",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:42.509073",
+    "response": {
+      "status_code": 200,
+      "order_count": 1,
+      "created_order_found": true,
+      "wedding_card_4_steps": true,
+      "all_steps_initially_false": true
+    }
+  },
+  {
+    "test": "Complete Step",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:42.664710",
+    "response": {
+      "status_code": 200,
+      "message": "Step completed successfully"
+    }
+  },
+  {
+    "test": "Get Order Detail",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:43.057523",
+    "response": {
+      "status_code": 200,
+      "order_id": "69a1ec6e3e4fdc4a5f4689fe",
+      "step_0_completed": true,
+      "steps_completed": [
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "test": "Search Orders",
+    "success": true,
+    "timestamp": "2026-02-27T19:11:43.197159",
+    "response": {
+      "status_code": 200,
+      "search_results_count": 1,
+      "john_order_found": true
+    }
+  }
+]
